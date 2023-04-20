@@ -15,10 +15,10 @@ LCP meet hoe lang het duurt totdat het grootste content element binnen de viewpo
 
 
 ### Cumulative Layout Shift (CLS)
-CLS meet het grootste aantal layout shifts dat tegelijkertijd plaatsvindt. Een layout shift vindt plaats als de positie van een element tussen rendered frames onverwacht veranderd. Deze layout shifts vinden vlak na elkaar plaats met een pauze van 0 tot 5 seconden. De ClS score wordt berekend door de score van de verschillende layout shifts bij elkaar op te tellen. Iedere layout shift-score wordt berekend met de volgende formule: Impact fraction x Distance fraction. 
+CLS meet het grootste aantal layout shifts dat tegelijkertijd plaatsvindt. Een layout shift vindt plaats als de positie van een element tussen rendered frames onverwacht veranderd. Deze layout shifts vinden vlak na elkaar plaats met een pauze van 0 tot 5 seconden. De ClS score wordt berekend door de score van de verschillende layout shifts bij elkaar op te tellen. 
 
+Iedere layout shift-score wordt berekend met de volgende formule: **Impact fraction x Distance fraction**. 
 Impact fraction is het percentage van de viewport dat in beslag wordt genomen door de layout shift. 
-
 Distance fraction is het percentage van de afstand binnen de viewport die het verschuivende deel afgelegd heeft.
 
 ### First Contentful Paint (FCP)
