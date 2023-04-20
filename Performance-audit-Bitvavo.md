@@ -84,3 +84,19 @@ Voor het verbeteren van TBT:
 * Gebruik zo min mogelijk JavaScript.
 * Gebruik zo min mogelijk externe scripts.
 * Verwijder niet gebruikte Fonts.
+
+## Opportunities
+
+* Beperk niet-gebruikt JavaScript. 
+  * Beperk niet-gebruikt JavaScript en stel het laden van scripts uit totdat ze nodig zijn zodat er minder bytes worden verbruikt door netwerkactiviteit.
+
+* Verwijder bronnen die de weergave blokkeren
+  * Bronnen blokkeren de eerste weergave voor de pagina. Overweeg kritieke JS/css inline te leveren en alle niet-kritieke JS/stijlen uit te stellen.
+
+## Diagnostics
+
+* Gebruikt geen passieve listeners om scrollprestaties te verbeteren.
+  * Overweeg je touch- en event-listeners te markeren als passive om de scrollprestaties van je pagina te verbeteren.
+
+* Lever statische items met een efficiënt cachebeleid
+  * Een lange levensduur voor het cachegeheugen kan herhaalde bezoeken aan je pagina versnellen.
