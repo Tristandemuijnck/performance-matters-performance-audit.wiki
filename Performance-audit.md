@@ -13,6 +13,7 @@ De test geeft aan dat er verbetering mogelijk is binnen de LCP categorie. CLS en
 ### Largest Contentful Paint (LCP)
 LCP meet hoe lang het duurt totdat het grootste content element binnen de viewport is geladen. Om een goede score te halen moet de LCP **2.5** seconden of minder zijn. Tijdens het meten van LCP wordt er gekeken naar `<img>` elementen, `<image>` elementen binnen een `svg` element, `<video>` elementen, elementen met een background image en block-level elementen met text nodes.
 
+
 ### Cumulative Layout Shift (CLS)
   *
 
