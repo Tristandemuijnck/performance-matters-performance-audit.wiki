@@ -81,4 +81,6 @@ TBT meet hoe lang het duurt totdat user input kan worden verwerkt op een pagina.
 
 Voor het verbeteren van TBT:
 
-* 
+* Gebruik zo min mogelijk JavaScript.
+* Gebruik zo min mogelijk externe scripts.
+* Verwijder niet gebruikte Fonts.
